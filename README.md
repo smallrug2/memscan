@@ -24,6 +24,5 @@ memory reading is unsupported (no /proc) - the script says so and exits cleanly.
 
 
 ## Credits
-- Coded by Muse Spark (Meta AI assistant) for smallrug2's open-source collection.
 - If this script helped you, a star on the repo is appreciated.
 
