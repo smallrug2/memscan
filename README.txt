@@ -21,5 +21,4 @@ Windows + Linux: yes (native backend per OS). macOS: process lookup works,
 memory reading is unsupported (no /proc) - the script says so and exits cleanly.
 
 CREDITS:
-- Coded by Muse Spark (Meta AI assistant) for smallrug2's open-source collection.
 - If this script helped you, a star on the repo is appreciated.
