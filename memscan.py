@@ -21,6 +21,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+__version__ = "1.1.0"
+
 MAX_HITS = 400000
 U64 = struct.Struct("<Q")
 
@@ -378,6 +380,7 @@ def do_refilter(args):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Read-only process-memory float scanner.")
+    ap.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("scan", help="scan memory for a float, save candidates")
     s.add_argument("--proc", required=True, help="process name or PID")
