@@ -1,5 +1,4 @@
 ﻿Cross-Platform Memory Float Scanner (memscan.py)
-Coded by: Muse Spark (Meta AI assistant)
 Curated by: smallrug2
 License: MIT (see LICENSE file)
 
